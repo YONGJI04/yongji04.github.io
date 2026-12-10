@@ -215,7 +215,7 @@ def build(out=DEFAULT_OUT):
     )
     cv.entry(
         ["FaceGuard: Protecting Public Photos from Face-Swap Deepfakes"],
-        sub="Hansung Univ.·LemonCloud Industry-Linked Capstone Design, Sep. 2026 – Present",
+        sub="Hansung Univ.·LemonCloud Industry-Linked Capstone Design, Sep.–Dec. 2026",
     )
     cv.entry(
         ["Hanjari: Bus Boarding Probability Service"],

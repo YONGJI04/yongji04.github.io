@@ -219,7 +219,7 @@ def build(out=DEFAULT_OUT):
     )
     cv.entry(
         ["Hanjari: Bus Boarding Probability Service"],
-        sub="Hansung Univ. Open-Source AI·SW Convergence Project, Sep. 2026 – Present",
+        sub="Hansung Univ. Open-Source AI·SW Convergence Project, Sep.–Dec. 2026",
         sub2="Role: AI & Data (data collection and modeling pipeline)",
     )
     # ---------------- CONTENT: end ----------------

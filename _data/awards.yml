@@ -1,5 +1,9 @@
 main:
   - title: "1st Place"
+    challenge: "Industry-Linked AI Capstone Design Competition — FaceGuard"
+    issuer: "Hansung Univ."
+    date: "2026.12"
+  - title: "1st Place"
     challenge: "Synthetic Microstructure-Based Material Property Prediction AI Competition"
     issuer: "DAKER (DACON)"
     date: "2026.10"

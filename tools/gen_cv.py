@@ -191,6 +191,7 @@ def build(out=DEFAULT_OUT):
     cv.columns(interests, experience, ratio=0.3)
 
     cv.section("Honors & Awards")
+    cv.award("1st Place", ", Industry-Linked AI Capstone Design Competition, Hansung Univ., 2026")
     cv.award("1st Place", ", Synthetic Microstructure Property Prediction AI Competition, DAKER·DACON, 2026")
     cv.award("3rd Place", ", Landslide Scar Detection, 2026 National Park AI Challenge, AIFactory, 2026")
     cv.award("3rd Place", ", Dead Conifer Detection, 2026 National Park AI Challenge, AIFactory, 2026")
@@ -213,8 +214,8 @@ def build(out=DEFAULT_OUT):
         sub="Hansung Univ.·KIST AI·SW Industry-Academic Collaboration Project, Apr.–Jul. 2026",
     )
     cv.entry(
-        ["Industry-Linked Capstone Design Project"],
-        sub="Hansung Univ.·LemonCloud Capstone Design, Sep. 2026 – Present",
+        ["FaceGuard: Protecting Public Photos from Face-Swap Deepfakes"],
+        sub="Hansung Univ.·LemonCloud Industry-Linked Capstone Design, Sep. 2026 – Present",
     )
     cv.entry(
         ["Hanjari: Bus Boarding Probability Service"],
